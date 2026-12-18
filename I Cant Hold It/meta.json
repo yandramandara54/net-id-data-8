@@ -1,0 +1,37 @@
+{
+  "title": "I Cant Hold It",
+  "description": "",
+  "tags": [],
+  "sourceFile": "I Cant Hold It.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "I Cant Hold It.Indonesian.srt",
+      "cues": 1478,
+      "default": true
+    },
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "I Cant Hold It.Indonesian [Original] (forced).srt",
+      "cues": 65,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "I Cant Hold It.English.srt",
+      "cues": 1220,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T12:33:34Z"
+}
